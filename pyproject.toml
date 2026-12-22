@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "exchange-settler"
+version = "0.1.0"
+description = "Size/colour exchange eligibility and settlement audit for Bangladesh F-commerce sellers"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abu Samet Ibna Haque" }]
+requires-python = ">=3.9"
+keywords = ["bangladesh", "f-commerce", "exchange", "cod", "ecommerce"]
+
+[project.scripts]
+exchange-settler = "exchange_settler.cli:main"
+
+[tool.setuptools]
+packages = ["exchange_settler"]
