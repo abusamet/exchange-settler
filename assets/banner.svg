@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#0b1e3a"/><stop offset="1" stop-color="#123a6d"/></linearGradient></defs>
+<rect width="1280" height="360" fill="url(#g)"/>
+<circle cx="1120" cy="60" r="180" fill="#c9a227" opacity="0.14"/>
+<text x="80" y="150" font-family="Segoe UI,Arial,sans-serif" font-size="72" font-weight="700" fill="#ffffff">Exchange Settler</text>
+<text x="82" y="215" font-family="Segoe UI,Arial,sans-serif" font-size="30" fill="#c9a227">Size/colour exchanges, settled fairly — every taka explained</text>
+<text x="82" y="275" font-family="Segoe UI,Arial,sans-serif" font-size="22" fill="#c7d5ea">Eligibility · who pays courier · price difference · refund · EN/BN drafts</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="300" viewBox="0 0 1280 300">
+<rect width="1280" height="300" fill="#0b1e3a"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="21" fill="#ffffff" text-anchor="middle">
+<rect x="40" y="105" width="210" height="90" rx="14" fill="#123a6d" stroke="#c9a227"/>
+<text x="145" y="145">exchanges.csv</text><text x="145" y="175" font-size="16" fill="#c7d5ea">your requests</text>
+<rect x="330" y="105" width="230" height="90" rx="14" fill="#123a6d" stroke="#c9a227"/>
+<text x="445" y="145">Policy engine</text><text x="445" y="175" font-size="16" fill="#c7d5ea">window · condition · stock</text>
+<rect x="640" y="105" width="230" height="90" rx="14" fill="#123a6d" stroke="#c9a227"/>
+<text x="755" y="145">Settlement</text><text x="755" y="175" font-size="16" fill="#c7d5ea">courier · diff · refund</text>
+<rect x="950" y="105" width="290" height="90" rx="14" fill="#123a6d" stroke="#c9a227"/>
+<text x="1095" y="145">Verdict + EN/BN draft</text><text x="1095" y="175" font-size="16" fill="#c7d5ea">text · JSON · CSV · strict</text>
+</g>
+<g stroke="#c9a227" stroke-width="3"><line x1="250" y1="150" x2="325" y2="150"/><line x1="560" y1="150" x2="635" y2="150"/><line x1="870" y1="150" x2="945" y2="150"/></g>
+</svg>
