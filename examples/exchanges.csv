@@ -1,0 +1,7 @@
+exchange_id,order_id,customer_name,phone,delivered_date,request_date,reason,original_sku,original_variant,original_price,replacement_sku,replacement_variant,replacement_price,replacement_stock,condition,courier_charge,amount_collected
+EX-1,ORD-101,Rahim Uddin,01711000001,2026-12-18,2026-12-20,size,TEE-01,M,850,TEE-01,L,850,4,unworn,100,100
+EX-2,ORD-102,Fatema Begum,01822000002,2026-12-18,2026-12-19,wrong_color_sent,SHOE-7,Black-42,2400,SHOE-7,White-42,2400,2,unworn,120,0
+EX-3,ORD-103,Karim Sheikh,01933000003,2026-12-01,2026-12-20,size,PANT-3,32,1500,PANT-3,34,1600,1,unworn,110,0
+EX-4,ORD-104,Nusrat Jahan,01644000004,2026-12-19,2026-12-21,color,DRESS-9,Red-M,3200,DRESS-9,Blue-M,3200,0,unworn,130,0
+EX-5,ORD-105,Tanvir Hasan,01555000005,2026-12-19,2026-12-21,change_mind,JKT-2,L,4500,TEE-9,M,1200,6,washed,140,0
+EX-6,ORD-106,Sharmin Akter,01366000006,2026-12-20,2026-12-22,size,TEE-01,XL,950,TEE-01,L,850,3,unworn,100,0
